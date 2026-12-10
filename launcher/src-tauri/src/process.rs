@@ -1115,6 +1115,7 @@ mod tests {
             ..Default::default()
         };
         fs::create_dir(root.join("shader-replace")).unwrap();
+        fs::write(root.join(GAME_EXE), b"exe").unwrap();
 
         let key = "LARP_DLSS_DYNAMIC_TARGET_FPS";
         assert!(is_managed_larp_env(key));
